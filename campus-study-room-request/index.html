@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Request a campus study room in a few simple steps.">
+  <title>StudySpace — Room Request</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#request">Skip to request form</a>
+  <header class="header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="StudySpace home"><span class="brand-mark">S</span> study<span class="accent">space.</span></a>
+      <div class="nav-links">
+        <a href="#how-it-works">How it works</a>
+        <a href="#guidelines">Guidelines</a>
+        <a href="#request">Request a room</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">CAMPUS ROOM REQUEST · STUDENT SERVICE</p>
+        <p class="greeting">A quieter place to focus.</p>
+        <h1>Make room<br>for <span class="accent">great ideas.</span></h1>
+        <p class="lead">Need a space for group study or focused work? Send a room request with your preferred schedule and group details. You’ll see a summary of your request after submitting.</p>
+        <a class="button" href="#request">Request a study room <span aria-hidden="true">↗</span></a>
+        <p class="meta">Simple request · Clear details · No account needed for this demo</p>
+      </div>
+      <div class="hero-visual" aria-label="Study room illustration">
+        <div class="float-note note-a">✦ FOCUS MODE<br><span>ON</span></div>
+        <div class="room-card">
+          <div class="room-top"><span>STUDYSPACE / 01</span><span class="live-dot">● AVAILABLE TO REQUEST</span></div>
+          <div class="room-art">
+            <div class="window"><span></span><span></span><span></span></div>
+            <div class="desk"></div><div class="chair"></div>
+            <div class="plant">✳</div>
+          </div>
+          <div class="room-caption"><div><strong>Your next study spot.</strong><small>Plan a session that works for your group.</small></div><span class="arrow-chip">↗</span></div>
+        </div>
+        <div class="float-note note-b">01 / PLAN<br><span>02 / REQUEST</span></div>
+      </div>
+    </section>
+
+    <section class="facts wrap" aria-label="Request highlights">
+      <div><small>WHO CAN REQUEST</small><strong>Currently enrolled students</strong></div>
+      <div><small>GROUP SIZE</small><strong>1–6 students</strong></div>
+      <div><small>SESSION LENGTH</small><strong>Up to 2 hours</strong></div>
+      <div><small>REQUEST STATUS</small><strong>Pending review</strong></div>
+    </section>
+
+    <section class="section muted" id="how-it-works">
+      <div class="wrap">
+        <p class="eyebrow">01 / THE PROCESS</p>
+        <h2>Three steps to a<br><span class="accent">better study session.</span></h2>
+        <p class="section-intro">Share the information needed to review your room request. This demo shows an on-page confirmation; it does not send a real booking to campus staff.</p>
+        <div class="steps-grid">
+          <article class="panel step"><span class="step-number">01</span><h3>Tell us who's coming</h3><p>Enter your contact details and the number of people in your group.</p></article>
+          <article class="panel step"><span class="step-number">02</span><h3>Choose your schedule</h3><p>Select a preferred date, time, and study room.</p></article>
+          <article class="panel step"><span class="step-number">03</span><h3>Review your request</h3><p>Submit the form to see a summary of the details you provided.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="request">
+      <div class="request-heading">
+        <div><p class="eyebrow">02 / REQUEST FORM</p><h2>Reserve your<br><span class="accent">study time.</span></h2></div>
+        <p class="section-intro">Complete all required fields. Requests are for planning purposes in this classroom project and are not real reservations.</p>
+      </div>
+      <div class="form-layout">
+        <aside class="panel side-info" id="guidelines">
+          <p class="eyebrow">BEFORE YOU SUBMIT</p>
+          <h3>A few helpful guidelines.</h3>
+          <ul>
+            <li>Use a valid student email address.</li>
+            <li>Group size must be between 1 and 6 students.</li>
+            <li>Choose today or a future date.</li>
+            <li>One request is for a session of up to two hours.</li>
+          </ul>
+          <div class="quote-card"><strong>“Small steps. Clear plans. Better focus.”</strong><small>Make your study time count.</small></div>
+          <p class="note">Demo project · No personal information is stored or transmitted.</p>
+        </aside>
+
+        <section class="panel form-panel" aria-labelledby="form-title">
+          <div class="form-title-row"><div><small>STUDYSPACE / REQUEST 001</small><h3 id="form-title">Your request details</h3></div><span class="required-note">* Required</span></div>
+          <form id="roomRequestForm" novalidate>
+            <div class="field-grid">
+              <div class="field">
+                <label for="fullName">Full name <span>*</span></label>
+                <input id="fullName" name="fullName" type="text" autocomplete="name" placeholder="e.g. Alex Santos" required minlength="2">
+              </div>
+              <div class="field">
+                <label for="studentEmail">Student email <span>*</span></label>
+                <input id="studentEmail" name="studentEmail" type="email" autocomplete="email" placeholder="name@student.edu" required>
+              </div>
+              <div class="field">
+                <label for="studentId">Student number <span>*</span></label>
+                <input id="studentId" name="studentId" type="text" placeholder="e.g. 2026-12345" required>
+              </div>
+              <div class="field">
+                <label for="groupSize">Number of students <span>*</span></label>
+                <select id="groupSize" name="groupSize" required>
+                  <option value="">Select group size</option>
+                  <option value="1">1 student</option><option value="2">2 students</option>
+                  <option value="3">3 students</option><option value="4">4 students</option>
+                  <option value="5">5 students</option><option value="6">6 students</option>
+                  <option value="7">7 students</option><option value="8">8 students</option>
+                </select>
+                <small class="hint">The project rule allows a maximum of 6 students.</small>
+              </div>
+              <div class="field">
+                <label for="room">Preferred room <span>*</span></label>
+                <select id="room" name="room" required>
+                  <option value="">Choose a room</option>
+                  <option value="Quiet Study Room">Quiet Study Room</option>
+                  <option value="Group Study Room A">Group Study Room A</option>
+                  <option value="Group Study Room B">Group Study Room B</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="requestDate">Preferred date <span>*</span></label>
+                <input id="requestDate" name="requestDate" type="date" required>
+              </div>
+              <fieldset class="field full">
+                <legend>Preferred time <span>*</span></legend>
+                <div class="radio-row">
+                  <label class="radio-option"><input type="radio" name="timeSlot" value="9:00 AM – 11:00 AM" required><span>9:00 AM – 11:00 AM</span></label>
+                  <label class="radio-option"><input type="radio" name="timeSlot" value="1:00 PM – 3:00 PM"><span>1:00 PM – 3:00 PM</span></label>
+                  <label class="radio-option"><input type="radio" name="timeSlot" value="3:00 PM – 5:00 PM"><span>3:00 PM – 5:00 PM</span></label>
+                </div>
+              </fieldset>
+              <div class="field full">
+                <label for="purpose">Purpose / notes <span class="optional">(optional)</span></label>
+                <textarea id="purpose" name="purpose" rows="3" placeholder="Tell us briefly what your group will work on."></textarea>
+              </div>
+            </div>
+            <div id="formMessage" class="form-message" role="alert" aria-live="polite" hidden></div>
+            <button class="submit-button" type="submit">Submit room request <span aria-hidden="true">↗</span></button>
+            <p class="form-footnote">By submitting, you confirm that the details above are accurate. This is a front-end demonstration only.</p>
+          </form>
+
+          <section id="confirmation" class="confirmation" aria-live="polite" hidden>
+            <div class="success-icon" aria-hidden="true">✓</div>
+            <p class="eyebrow">REQUEST SUMMARY</p>
+            <h3>Your request is ready, <span id="confirmName"></span>.</h3>
+            <p class="confirmation-intro">Here are the details you submitted. This is a demo confirmation, not an approved room reservation.</p>
+            <dl class="summary-list">
+              <div><dt>Student email</dt><dd id="confirmEmail"></dd></div>
+              <div><dt>Room</dt><dd id="confirmRoom"></dd></div>
+              <div><dt>Date & time</dt><dd id="confirmSchedule"></dd></div>
+              <div><dt>Group size</dt><dd id="confirmGroup"></dd></div>
+              <div><dt>Student number</dt><dd id="confirmId"></dd></div>
+            </dl>
+            <button type="button" class="secondary-button" id="editRequest">Edit my request</button>
+          </section>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap footer"><a class="brand footer-brand" href="#home">study<span class="accent">space.</span></a><span>Designed for focused learning.</span><small>Web Programming Laboratory Activity 3 · Demo</small><a href="#home">Back to top ↑</a></div></footer>
+</body>
+</html>

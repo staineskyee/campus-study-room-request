@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1100" viewBox="0 0 900 1100">
+<rect width="900" height="1100" fill="#17131f"/>
+<g font-family="Arial,sans-serif" fill="#f4eff9">
+<rect x="55" y="35" width="790" height="58" rx="12" fill="#282137" stroke="#c3a5f4"/>
+<text x="80" y="72" font-size="22" font-weight="bold">studyspace.</text><text x="620" y="70" font-size="14">How it works  Guidelines  Request</text>
+<rect x="55" y="125" width="790" height="250" rx="18" fill="#1e1929" stroke="#92889d"/>
+<text x="85" y="170" fill="#c3a5f4" font-size="13">HERO / INTRODUCTION</text><text x="85" y="225" font-size="34" font-weight="bold">Make room for great ideas.</text>
+<text x="85" y="265" fill="#b6adbf" font-size="16">Short explanation and request call-to-action</text>
+<rect x="85" y="300" width="180" height="42" rx="8" fill="#c3a5f4"/><text x="105" y="327" fill="#21182d" font-size="14">Request a room</text>
+<rect x="55" y="400" width="790" height="95" rx="12" fill="#282137" stroke="#92889d"/>
+<text x="80" y="438" font-size="14">FACTS: eligible users · group size · session length · status</text>
+<rect x="55" y="525" width="790" height="110" rx="12" fill="#1e1929" stroke="#92889d"/>
+<text x="80" y="565" fill="#c3a5f4" font-size="13">HOW IT WORKS</text><text x="80" y="600" font-size="17">Three short steps explaining the request process</text>
+<rect x="55" y="665" width="245" height="355" rx="15" fill="#282137" stroke="#92889d"/>
+<text x="80" y="710" fill="#c3a5f4" font-size="13">GUIDELINES</text><text x="80" y="750" font-size="16">Eligibility</text><text x="80" y="785" fill="#b6adbf" font-size="13">Group limit</text><text x="80" y="815" fill="#b6adbf" font-size="13">Date rule</text>
+<rect x="325" y="665" width="520" height="355" rx="15" fill="#282137" stroke="#c3a5f4"/>
+<text x="350" y="710" fill="#c3a5f4" font-size="13">REQUEST FORM</text>
+<g fill="#1b1725" stroke="#92889d"><rect x="350" y="735" width="220" height="45" rx="7"/><rect x="590" y="735" width="230" height="45" rx="7"/><rect x="350" y="795" width="220" height="45" rx="7"/><rect x="590" y="795" width="230" height="45" rx="7"/><rect x="350" y="855" width="220" height="45" rx="7"/><rect x="590" y="855" width="230" height="45" rx="7"/></g>
+<text x="365" y="763" fill="#b6adbf" font-size="12">Name</text><text x="605" y="763" fill="#b6adbf" font-size="12">Email</text><text x="365" y="823" fill="#b6adbf" font-size="12">Student number</text><text x="605" y="823" fill="#b6adbf" font-size="12">Group size</text><text x="365" y="883" fill="#b6adbf" font-size="12">Room</text><text x="605" y="883" fill="#b6adbf" font-size="12">Date / time</text>
+<rect x="350" y="925" width="470" height="42" rx="8" fill="#c3a5f4"/><text x="510" y="952" fill="#21182d" font-size="14">Submit room request</text>
+<text x="450" y="1065" text-anchor="middle" fill="#92889d" font-size="13">WIREFRAME · NOT TO SCALE</text>
+</g></svg>
